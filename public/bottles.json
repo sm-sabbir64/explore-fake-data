@@ -1,65 +1,18 @@
 [
-  {
-    "id": 1,
-    "name": "Aquafina",
-    "capacity": "500ml",
-    "material": "Plastic",
-    "price": 30,
-    "hold": "cold",
-    "image": "https://example.com/images/aquafina-500ml.jpg"
-  },
-  {
-    "id": 2,
-    "name": "Kinley",
-    "capacity": "1L",
-    "material": "Plastic",
-    "price": 40,
-    "hold": "cold",
-    "image": "https://example.com/images/kinley-1l.jpg"
-  },
-  {
-    "id": 3,
-    "name": "Nestle Pure Life",
-    "capacity": "750ml",
-    "material": "Plastic",
-    "price": 35,
-    "hold": "cold",
-    "image": "https://example.com/images/nestle-750ml.jpg"
-  },
-  {
-    "id": 4,
-    "name": "Milton",
-    "capacity": "1L",
-    "material": "Steel",
-    "price": 550,
-    "hold": "hot & cold",
-    "image": "https://example.com/images/milton-steel-1l.jpg"
-  },
-  {
-    "id": 5,
-    "name": "Tupperware",
-    "capacity": "750ml",
-    "material": "Plastic",
-    "price": 450,
-    "hold": "hot & cold",
-    "image": "https://example.com/images/tupperware-750ml.jpg"
-  },
-  {
-    "id": 6,
-    "name": "Thermos",
-    "capacity": "1.5L",
-    "material": "Steel",
-    "price": 1200,
-    "hold": "hot & cold",
-    "image": "https://example.com/images/thermos-1.5l.jpg"
-  },
-  {
-    "id": 7,
-    "name": "Cello",
-    "capacity": "1L",
-    "material": "Plastic",
-    "price": 300,
-    "hold": "cold",
-    "image": "https://example.com/images/cello-1l.jpg"
-  }
+  { "id": 1, "name": "Aquafina", "capacity": "500ml", "material": "Plastic", "price": 30, "hold": "cold", "image": "https://m.media-amazon.com/images/I/71dI7Io0IWL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 2, "name": "Kinley", "capacity": "1L", "material": "Plastic", "price": 40, "hold": "cold", "image": "https://m.media-amazon.com/images/I/711SuXW2zWL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 3, "name": "Nestle Pure Life", "capacity": "750ml", "material": "Plastic", "price": 35, "hold": "cold", "image": "https://m.media-amazon.com/images/I/61E4CFRa2ML._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 4, "name": "Milton", "capacity": "1L", "material": "Steel", "price": 550, "hold": "hot & cold", "image": "https://m.media-amazon.com/images/I/61SKDFqY-CL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 5, "name": "Tupperware", "capacity": "750ml", "material": "Plastic", "price": 450, "hold": "cold", "image": "https://m.media-amazon.com/images/I/71nezUnkQQL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 6, "name": "Bisleri", "capacity": "1L", "material": "Plastic", "price": 20, "hold": "cold", "image": "https://m.media-amazon.com/images/I/613BnQIzINL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 7, "name": "Cello H2O", "capacity": "1L", "material": "Stainless Steel", "price": 425, "hold": "hot & cold", "image": "https://m.media-amazon.com/images/I/619gdMXmHrL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 8, "name": "Evian", "capacity": "330ml", "material": "Glass", "price": 180, "hold": "cold", "image": "https://m.media-amazon.com/images/I/61orVA67zOL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 9, "name": "Borosil Hydra", "capacity": "850ml", "material": "Copper", "price": 950, "hold": "hot & cold", "image": "https://m.media-amazon.com/images/I/612dkUJoccL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 10, "name": "Puma Sport", "capacity": "600ml", "material": "BPA Free Plastic", "price": 799, "hold": "cold", "image": "https://m.media-amazon.com/images/I/61bVxfXOjNL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 11, "name": "Hydro Flask", "capacity": "950ml", "material": "Insulated Steel", "price": 3200, "hold": "hot & cold", "image": "https://m.media-amazon.com/images/I/51Q7LrNtDhS._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 12, "name": "Signoraware", "capacity": "1L", "material": "Plastic", "price": 120, "hold": "cold", "image": "https://m.media-amazon.com/images/I/61Q3C33opGL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 13, "name": "Vaya Drynk", "capacity": "600ml", "material": "Stainless Steel", "price": 1100, "hold": "hot & cold", "image": "https://m.media-amazon.com/images/I/71aibxrjqDL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 14, "name": "Pigeon Aqua", "capacity": "750ml", "material": "Aluminium", "price": 350, "hold": "cold", "image": "https://m.media-amazon.com/images/I/510wZtW0pRL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 15, "name": "CamelBak", "capacity": "750ml", "material": "Tritan Plastic", "price": 1500, "hold": "cold", "image": "https://m.media-amazon.com/images/I/71LuB+l+1IL._AC_UL480_FMwebp_QL65_.jpg" },
+  { "id": 16, "name": "Nike Hyperfuel", "capacity": "700ml", "material": "Rubber/Plastic", "price": 1200, "hold": "cold", "image": "https://m.media-amazon.com/images/I/51Ou1xifQUL._AC_UL480_FMwebp_QL65_.jpg" }
 ]
