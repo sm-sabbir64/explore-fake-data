@@ -2,7 +2,7 @@ import "./App.css";
 
 function App() {
 
-  const waterBottles = [
+  const bottles = [
   { id: 1, name: "Aquafina", capacity: "500ml", material: "Plastic", price: 30 },
   { id: 2, name: "Kinley", capacity: "1L", material: "Plastic", price: 40 },
   { id: 3, name: "Nestle Pure Life", capacity: "750ml", material: "Plastic", price: 35 },
@@ -13,7 +13,7 @@ function App() {
   return (
     <>
       <h1>Buy Awesome Water bottle</h1>
-      <waterBottles></waterBottles>
+      
     </>
   );
 }

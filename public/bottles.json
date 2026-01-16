@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 30,
+    "hold": "cold",
+    "image": "https://example.com/images/aquafina-500ml.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 40,
+    "hold": "cold",
+    "image": "https://example.com/images/kinley-1l.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Nestle Pure Life",
+    "capacity": "750ml",
+    "material": "Plastic",
+    "price": 35,
+    "hold": "cold",
+    "image": "https://example.com/images/nestle-750ml.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Milton",
+    "capacity": "1L",
+    "material": "Steel",
+    "price": 550,
+    "hold": "hot & cold",
+    "image": "https://example.com/images/milton-steel-1l.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Tupperware",
+    "capacity": "750ml",
+    "material": "Plastic",
+    "price": 450,
+    "hold": "hot & cold",
+    "image": "https://example.com/images/tupperware-750ml.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Thermos",
+    "capacity": "1.5L",
+    "material": "Steel",
+    "price": 1200,
+    "hold": "hot & cold",
+    "image": "https://example.com/images/thermos-1.5l.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Cello",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 300,
+    "hold": "cold",
+    "image": "https://example.com/images/cello-1l.jpg"
+  }
+]
